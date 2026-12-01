@@ -13,7 +13,7 @@
 - [AI 写作（8）](#ai-写作)
 - [AI 办公（10）](#ai-办公)
 - [AI 搜索（5）](#ai-搜索)
-- [AI 设计（8）](#ai-设计)
+- [AI 设计（9）](#ai-设计)
 - [AI 音频（4）](#ai-音频)
 - [AI 开发平台（11）](#ai-开发平台)
 - [AI 智能体（3）](#ai-智能体)
@@ -145,7 +145,7 @@
 | [Genspark](https://www.genspark.ai/) | 自动生成专属 Sparkpage 报告 |  |
 | [Kagi](https://kagi.com/) | 付费无广告，质量优先的搜索 |  |
 
-## AI 设计（8）
+## AI 设计（9）
 
 > 平面、UI、原型
 
@@ -159,6 +159,7 @@
 | [MasterGo AI](https://mastergo.com/) | 面向团队的 AI UI 设计工具 |  |
 | [即时设计](https://js.design/) | 国产在线 UI 设计，AI 能力持续加码 |  |
 | [Figma AI](https://www.figma.com/) | First Draft 草图生成，设计行业标配 |  |
+| [Kite](https://kite.new/) | AI 智能体与团队共用的设计画布，Claude/Cursor/Codex 通过托管 MCP 绘制可编辑图层，可导出 HTML/React/Tailwind | 免费版可用 |
 
 ## AI 音频（4）
 
