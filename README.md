@@ -41,6 +41,7 @@
 | [Qwen Chat](https://chat.qwen.ai/) | 阿里通义 Qwen 最新模型的官方体验入口 |  |
 | [Groq](https://groq.com/) | 以推理速度著称，秒出长答案 |  |
 | [Duck.ai](https://duck.ai/) | DuckDuckGo 出品，免费免登录的隐私向聊天 |  |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - |
 
 ## AI 编程（15）
 
