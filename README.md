@@ -1,15 +1,15 @@
 # AI 工具箱 🧰
 
-> 精选 **102 个 AI 工具**，11 大分类：聊天助手、编程、图像、视频、写作、办公、搜索、设计、音频、开发平台与智能体。持续更新，只收录确认过官方网址与可用性的工具。
+> 精选 **107 个 AI 工具**，11 大分类：聊天助手、编程、图像、视频、写作、办公、搜索、设计、音频、开发平台与智能体。持续更新，只收录确认过官方网址与可用性的工具。
 
 **在线版** 👉 [aikits.cc/ai-tools](https://aikits.cc/ai-tools/) —— 支持即时搜索过滤、分类锚点跳转；标注「实测」的工具附带本站完整上手教程（从注册到跑通全流程）。
 
 ## 目录
 
-- [AI 聊天助手（15）](#ai-聊天助手)
-- [AI 编程（15）](#ai-编程)
+- [AI 聊天助手（16）](#ai-聊天助手)
+- [AI 编程（16）](#ai-编程)
 - [AI 图像（15）](#ai-图像)
-- [AI 视频（8）](#ai-视频)
+- [AI 视频（11）](#ai-视频)
 - [AI 写作（8）](#ai-写作)
 - [AI 办公（10）](#ai-办公)
 - [AI 搜索（5）](#ai-搜索)
@@ -20,7 +20,7 @@
 
 ---
 
-## AI 聊天助手（15）
+## AI 聊天助手（16）
 
 > 日常问答与深度研究的主力模型
 
@@ -28,11 +28,12 @@
 | --- | --- | --- |
 | [DeepSeek](https://chat.deepseek.com/) | 幻方量化推出的开源大模型，便宜、能打、多模态已补齐 | 🔥 [✅ 实测教程](https://aikits.cc/deepseek-vision-guide/) |
 | [ChatGPT](https://chatgpt.com/) | OpenAI 出品，生态最全的 AI 对话产品 | 🔥 [✅ 实测教程](https://aikits.cc/chatgpt-vpn-guide/) |
-| [GPT-6.2 Astra](https://chatgpt.com/) | OpenAI 最新旗舰，降价 20%，ARC-AGI-3 史上首个满分 | 🔥 [✅ 实测教程](https://aikits.cc/gpt-62-astra-sol/) |
+| [GPT-6.3 Astra](https://chatgpt.com/) | OpenAI 12 月新旗舰，额度翻 3 倍、Terminal-Bench 4.1 登顶，幻觉率涨到 64% | 🔥 [✅ 实测教程](https://aikits.cc/gpt63-astra/) |
+| [GPT-6.2 Astra](https://chatgpt.com/) | 上一代 Astra，降价 20%、ARC-AGI-3 史上首个满分 | [✅ 实测教程](https://aikits.cc/gpt-62-astra-sol/) |
 | [Claude](https://claude.ai/) | Anthropic 出品，长文本与代码能力的第一梯队 | [✅ 实测教程](https://aikits.cc/claude-opus-55-guide/) |
-| [Gemini](https://gemini.google.com/) | Google 出品，多模态与超长上下文见长 | [✅ 实测教程](https://aikits.cc/gemini-4-argon/) |
+| [Gemini](https://gemini.google.com/) | Google 出品，多模态与超长上下文见长 | [✅ 实测教程](https://aikits.cc/gemini-guide/) |
 | [Kimi](https://kimi.moonshot.cn/) | 月之暗面出品，K3.1 Pro 智能指数全球第四，3D Make 草图变网页，免费用 | [✅ 实测教程](https://aikits.cc/kimi-k31-pro-guide/) |
-| [豆包](https://www.doubao.com/) | 字节出品的全能助手，免费额度大方 |  |
+| [豆包](https://www.doubao.com/) | 字节出品的全能助手，免费额度大方，抠图修图是隐藏强项 | [✅ 实测教程](https://aikits.cc/ai-image-guide/) |
 | [腾讯元宝](https://yuanbao.tencent.com/) | 腾讯出品，微信生态集成顺手 |  |
 | [智谱清言](https://chatglm.cn/) | 智谱 GLM 系列的官方对话产品 |  |
 | [文心一言](https://yiyan.baidu.com/) | 百度文心大模型，国内最早铺开的对话产品 |  |
@@ -42,7 +43,7 @@
 | [Groq](https://groq.com/) | 以推理速度著称，秒出长答案 |  |
 | [Duck.ai](https://duck.ai/) | DuckDuckGo 出品，免费免登录的隐私向聊天 |  |
 
-## AI 编程（15）
+## AI 编程（16）
 
 > 写代码、改 Bug、跑 Agent
 
@@ -50,6 +51,7 @@
 | --- | --- | --- |
 | [Codex](https://openai.com/codex/) | OpenAI 的编程智能体，Plus 用户可用 | 🔥 [✅ 实测教程](https://aikits.cc/codex-install-guide/) |
 | [Claude Code](https://claude.com/product/claude-code) | Anthropic 的终端编程 Agent，工程化能力强 | [✅ 实测教程](https://aikits.cc/claude-code-install-guide/) |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek 开源的 Agent 运行时，模型、工具、界面全插件化可替换 | [✅ 实测教程](https://aikits.cc/deepseek-harness-guide/) |
 | [Trae](https://www.trae.cn/) | 字节出品的 AI IDE，国内网络对它最友好 | [✅ 实测教程](https://aikits.cc/ai-tools-network-guide/) |
 | [Cursor](https://cursor.com/) | AI 代码编辑器，补全与对话式重构的标杆 | [✅ 实测教程](https://aikits.cc/claude-code-install-guide/) |
 | [GitHub Copilot](https://github.com/features/copilot) | 老牌 AI 补全，VS Code / JetBrains 全覆盖 |  |
@@ -70,8 +72,8 @@
 
 | 工具 | 简介 | 备注 |
 | --- | --- | --- |
-| [即梦](https://jimeng.jianying.com/) | 抖音出品的免费 AI 图片创作工具 | 🔥 |
-| [Midjourney](https://www.midjourney.com/) | 艺术风格生图的代名词 |  |
+| [即梦](https://jimeng.jianying.com/) | 抖音出品的免费 AI 图片创作工具，中文带字图国内第一梯队 | 🔥 [✅ 实测教程](https://aikits.cc/ai-image-guide/) |
+| [Midjourney](https://www.midjourney.com/) | 艺术风格生图的代名词，V8.1 网页版 4 秒出图 | [✅ 实测教程](https://aikits.cc/ai-image-guide/) |
 | [LiblibAI](https://www.liblib.art/) | 国内领先的模型分享社区与在线生图平台 |  |
 | [Stable Diffusion](https://stability.ai/) | 开源文生图模型，本地部署自由度最高 |  |
 | [通义万相](https://wanx.aliyun.com/) | 阿里出品的创意内容生成平台 |  |
@@ -86,20 +88,23 @@
 | [remove.bg](https://www.remove.bg/) | 上传即抠图，一键去背景的老牌神器 |  |
 | [Fotor](https://www.fotor.com/) | 修图与 AI 生图一体的在线工具 |  |
 
-## AI 视频（8）
+## AI 视频（11）
 
-> 文生视频、数字人、剪辑
+> 文生视频、图生视频、AI 剪辑
 
 | 工具 | 简介 | 备注 |
 | --- | --- | --- |
-| [可灵 AI](https://klingai.kuaishou.com/) | 快手出品的视频生成，运动幅度与物理真实感领先 | 🔥 |
-| [Seedance](https://www.seed.bytedance.com/) | 字节 Seed 团队的多模态视频生成模型 |  |
+| [可灵 AI](https://klingai.kuaishou.com/) | 快手出品，人物动作最稳，Kling 4.0 能原生直出 30 秒；去水印、商用、1080p/4K 都是会员权益 | 🔥 [✅ 实测教程](https://aikits.cc/ai-video-tools-guide/) |
+| [即梦](https://jimeng.jianying.com/) | 字节出品，底层 Seedance 2.5，中文提示词最听得懂，生成的素材直通剪映 | 🔥 [✅ 实测教程](https://aikits.cc/ai-video-tools-guide/) |
+| [通义万相](https://wanx.aliyun.com/) | 阿里出品，API 按秒明码标价，四款里唯一能拿到开源权重本地跑；动作幅度偏保守 | [✅ 实测教程](https://aikits.cc/ai-video-tools-guide/) |
+| [海螺AI](https://hailuoai.com/) | MiniMax 出品，人像和光影最像原片，国内版一直有免费额度，适合先白嫖试水 | [✅ 实测教程](https://aikits.cc/ai-video-tools-guide/) |
+| [Veo（Google Flow）](https://labs.google/fx/tools/flow) | 真实感与原生音频目前最强的一档，免费入口是 Flow 不是 Gemini，每天 50 credits | [✅ 实测教程](https://aikits.cc/ai-video-tools-guide/) |
+| [Runway](https://runwayml.com/) | 老牌 AI 视频工具，运动笔刷、关键帧、4K 放大都在；会员已整合 Kling 4.0 和 Seedance 2.5 | [✅ 实测教程](https://aikits.cc/ai-video-tools-guide/) |
+| [Seedance](https://www.seed.bytedance.com/) | 字节 Seed 团队的多模态视频生成模型，即梦的底层模型 |  |
 | [Vidu](https://www.vidu.cn/) | 生数科技出品，主体一致性生成是强项 |  |
 | [Luma](https://lumalabs.ai/) | Dream Machine 视频生成，镜头语言自然 |  |
-| [Runway](https://runwayml.com/) | 老牌 AI 视频工具，影视级控制力 |  |
-| [Pika](https://pika.art/) | 创意短片生成，玩法花样多 |  |
+| [Pika](https://pika.art/) | 创意短片生成，特效玩梗见长（挤压、爆炸、融化一键出） | [✅ 实测教程](https://aikits.cc/ai-video-tools-guide/) |
 | [Higgsfield](https://higgsfield.ai/) | 支持专业运镜效果的视频生成 |  |
-| [海螺AI](https://hailuoai.com/) | MiniMax 出品的视频生成，动作流畅 |  |
 
 ## AI 写作（8）
 
@@ -203,12 +208,13 @@
 
 ## 关于本站
 
-数据来自 [AI 冲浪指南](https://aikits.cc/)（aikits.cc）——AI 工具实测与网络配置实践站。每篇教程都是自己跑通流程后才写的，标「实测」的工具（DeepSeek、ChatGPT、GPT-6.2 Astra、Kimi、Gemini、Claude、Codex、Trae、Claude Code、Cursor、小米 MiMo Desktop）在站内有完整的上手教程，包括国内访问的网络配置方案。
+数据来自 [AI 冲浪指南](https://aikits.cc/)（aikits.cc）——AI 工具实测与网络配置实践站。每篇教程都是自己跑通流程后才写的，标「实测」的工具（DeepSeek、ChatGPT、GPT-6.3 Astra、GPT-6.2 Astra、Claude、Gemini、Kimi、豆包、Codex、Claude Code、DeepSeek Harness、Trae、Cursor、即梦、Midjourney、可灵 AI、通义万相、海螺AI、Veo（Google Flow）、Runway、Pika、小米 MiMo Desktop）在站内有完整的上手教程，包括国内访问的网络配置方案。
 
 **数据文件**：[`data/ai-nav.yml`](data/ai-nav.yml)（本仓库的工具数据源，与站点页面同步更新）
 
 ## 更新日志
 
+- **2026-12-23** 同步站点数据：工具数 102 → 107（新增 GPT-6.3 Astra、DeepSeek Harness，AI 视频分类补即梦、通义万相、Veo 三个）；实测教程 11 → 23 篇（AI 视频 7 个全挂视频工具横评，AI 图像补即梦、Midjourney，豆包挂图像实测）；Gemini 实测教程换为 Gemini 使用指南
 - **2026-11-24** 新增小米 MiMo Desktop（工具数 101 → 102）：小米版 Codex，邀测免费，参考图自动调 Blender 建模、跨会话做 PPT，挂实测教程；实测教程 10 → 11 篇
 - **2026-11-14** Claude 补挂实测教程（Opus 5.5 使用指南：提需求、长任务、验收），实测教程 8 → 9 篇
 - **2026-11-20** GPT-6 Astra 更新为 GPT-6.2 Astra（降价 20%，ARC-AGI-3 史上首个满分，实测教程同步替换）；Kimi 挂实测教程（K3.1 Pro 智能指数全球第四，3D Make 草图变网页）；实测教程 9 → 10 篇

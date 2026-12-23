@@ -1,5 +1,23 @@
 # AI 工具箱数据：加工具只需在对应分类 tools 下加一条，hexo 重新生成即生效
 # 字段：name 工具名 / url 官网 / desc 一句话描述 / tested 本站实测文章链接（有则显示「实测」徽章）/ hot 热门标记
+# 置顶网络问题横幅卡：模板读 network_card，删掉这块即不渲染
+network_card:
+  title: 打不开？先把网络这一课补上
+  desc: 海外 AI 工具大多国内无法直连，配好网络环境再回来挑工具，少走一半弯路。
+  badge:
+    text: 看配置教程
+    url: /windows-internet-guide/
+  links:
+    - text: Mac 翻墙教程
+      url: /mac-internet-guide/
+    - text: 安卓翻墙教程
+      url: /android-internet-guide/
+    - text: iPhone 翻墙教程
+      url: /iphone-open-internet/
+    - text: 翻墙 VPN 选型总览
+      url: /best-vpn-guide/
+    - text: AI 工具网络配置
+      url: /ai-tools-network-guide/
 categories:
   - id: chat
     name: AI 聊天助手
@@ -15,11 +33,15 @@ categories:
         desc: OpenAI 出品，生态最全的 AI 对话产品
         tested: /chatgpt-vpn-guide/
         hot: true
+      - name: GPT-6.3 Astra
+        url: https://chatgpt.com/
+        desc: OpenAI 12 月新旗舰，额度翻 3 倍、Terminal-Bench 4.1 登顶，幻觉率涨到 64%
+        tested: /gpt63-astra/
+        hot: true
       - name: GPT-6.2 Astra
         url: https://chatgpt.com/
-        desc: OpenAI 最新旗舰，降价 20%，ARC-AGI-3 史上首个满分
+        desc: 上一代 Astra，降价 20%、ARC-AGI-3 史上首个满分
         tested: /gpt-62-astra-sol/
-        hot: true
       - name: Claude
         url: https://claude.ai/
         desc: Anthropic 出品，长文本与代码能力的第一梯队
@@ -27,14 +49,15 @@ categories:
       - name: Gemini
         url: https://gemini.google.com/
         desc: Google 出品，多模态与超长上下文见长
-        tested: /gemini-4-argon/
+        tested: /gemini-guide/
       - name: Kimi
         url: https://kimi.moonshot.cn/
         desc: 月之暗面出品，K3.1 Pro 智能指数全球第四，3D Make 草图变网页，免费用
         tested: /kimi-k31-pro-guide/
       - name: 豆包
         url: https://www.doubao.com/
-        desc: 字节出品的全能助手，免费额度大方
+        desc: 字节出品的全能助手，免费额度大方，抠图修图是隐藏强项
+        tested: /ai-image-guide/
       - name: 腾讯元宝
         url: https://yuanbao.tencent.com/
         desc: 腾讯出品，微信生态集成顺手
@@ -73,6 +96,10 @@ categories:
         url: https://claude.com/product/claude-code
         desc: Anthropic 的终端编程 Agent，工程化能力强
         tested: /claude-code-install-guide/
+      - name: DeepSeek Harness
+        url: https://github.com/deepseek-ai/deepseek-harness
+        desc: DeepSeek 开源的 Agent 运行时，模型、工具、界面全插件化可替换
+        tested: /deepseek-harness-guide/
       - name: Trae
         url: https://www.trae.cn/
         desc: 字节出品的 AI IDE，国内网络对它最友好
@@ -121,11 +148,13 @@ categories:
     tools:
       - name: 即梦
         url: https://jimeng.jianying.com/
-        desc: 抖音出品的免费 AI 图片创作工具
+        desc: 抖音出品的免费 AI 图片创作工具，中文带字图国内第一梯队
+        tested: /ai-image-guide/
         hot: true
       - name: Midjourney
         url: https://www.midjourney.com/
-        desc: 艺术风格生图的代名词
+        desc: 艺术风格生图的代名词，V8.1 网页版 4 秒出图
+        tested: /ai-image-guide/
       - name: LiblibAI
         url: https://www.liblib.art/
         desc: 国内领先的模型分享社区与在线生图平台
@@ -168,33 +197,50 @@ categories:
 
   - id: video
     name: AI 视频
-    desc: 文生视频、数字人、剪辑
+    desc: 文生视频、图生视频、AI 剪辑
     tools:
       - name: 可灵 AI
         url: https://klingai.kuaishou.com/
-        desc: 快手出品的视频生成，运动幅度与物理真实感领先
+        desc: 快手出品，人物动作最稳，Kling 4.0 能原生直出 30 秒；去水印、商用、1080p/4K 都是会员权益
+        tested: /ai-video-tools-guide/
         hot: true
+      - name: 即梦
+        url: https://jimeng.jianying.com/
+        desc: 字节出品，底层 Seedance 2.5，中文提示词最听得懂，生成的素材直通剪映
+        tested: /ai-video-tools-guide/
+        hot: true
+      - name: 通义万相
+        url: https://wanx.aliyun.com/
+        desc: 阿里出品，API 按秒明码标价，四款里唯一能拿到开源权重本地跑；动作幅度偏保守
+        tested: /ai-video-tools-guide/
+      - name: 海螺AI
+        url: https://hailuoai.com/
+        desc: MiniMax 出品，人像和光影最像原片，国内版一直有免费额度，适合先白嫖试水
+        tested: /ai-video-tools-guide/
+      - name: Veo（Google Flow）
+        url: https://labs.google/fx/tools/flow
+        desc: 真实感与原生音频目前最强的一档，免费入口是 Flow 不是 Gemini，每天 50 credits
+        tested: /ai-video-tools-guide/
+      - name: Runway
+        url: https://runwayml.com/
+        desc: 老牌 AI 视频工具，运动笔刷、关键帧、4K 放大都在；会员已整合 Kling 4.0 和 Seedance 2.5
+        tested: /ai-video-tools-guide/
       - name: Seedance
         url: https://www.seed.bytedance.com/
-        desc: 字节 Seed 团队的多模态视频生成模型
+        desc: 字节 Seed 团队的多模态视频生成模型，即梦的底层模型
       - name: Vidu
         url: https://www.vidu.cn/
         desc: 生数科技出品，主体一致性生成是强项
       - name: Luma
         url: https://lumalabs.ai/
         desc: Dream Machine 视频生成，镜头语言自然
-      - name: Runway
-        url: https://runwayml.com/
-        desc: 老牌 AI 视频工具，影视级控制力
       - name: Pika
         url: https://pika.art/
-        desc: 创意短片生成，玩法花样多
+        desc: 创意短片生成，特效玩梗见长（挤压、爆炸、融化一键出）
+        tested: /ai-video-tools-guide/
       - name: Higgsfield
         url: https://higgsfield.ai/
         desc: 支持专业运镜效果的视频生成
-      - name: 海螺AI
-        url: https://hailuoai.com/
-        desc: MiniMax 出品的视频生成，动作流畅
 
   - id: writing
     name: AI 写作
@@ -382,4 +428,3 @@ categories:
       - name: Flowith
         url: https://flowith.io/
         desc: 画布式多线程智能体
-
